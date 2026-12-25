@@ -1,0 +1,20 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Builds the public blog in XHBlogs/. my-blog-manager/ is a local-only admin
+# console and is not deployed.
+[build]
+  base = "XHBlogs"
+  # Deploys run through the Netlify CLI don't install the subfolder's
+  # dependencies, so install them only when they are missing.
+  command = "test -d node_modules/next || npm ci && npm run build"
+  # Relative to the base directory, so this is XHBlogs/.next
+  publish = ".next"
+
+[build.environment]
+  # Next.js 16 needs Node >= 20.9; the locked camera-controls package needs >= 22.
+  NODE_VERSION = "22"
+
+# Declared explicitly because framework detection at the repository root finds
+# no app. Serves the pages and API routes; Netlify picks the current version.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
