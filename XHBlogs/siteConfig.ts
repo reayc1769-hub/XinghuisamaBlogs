@@ -39,7 +39,7 @@ export const siteConfig = {
     Telegram: "https://t.me/Suwan_TxT",
     google: "",
     email: "reayc1769@gmail.com/Suwan_TxT@proton.me",
-    qq: "2701424012",
+    qq: "2701424023",
     wechat: "_tian_0601",
   },
   counts: {
