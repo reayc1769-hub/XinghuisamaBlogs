@@ -3,9 +3,9 @@
 export const siteConfig = {
   // 1. 网站标题与博主信息
   title: "月見小笺～Tsukimi",
-  faviconUrl: "https://cdn.jsdelivr.net/gh/reayc1769-hub/my-blog-images@main/Screenshot_20260808_181906.jpg",
+  faviconUrl: "https://cdn.jsdelivr.net/gh/reayc1769-hub/my-blog-images@main/Screenshot_20261225_094911.jpg",
   authorName: "Tsukimi月見",
-  bio: "一个爱好音乐 编程 AI的学生凑乐乐",
+  bio: "一个爱好音乐 编程 捣鼓AI的学生凑乐乐",
 
   navTitle: "Tsukimi月見",
 
@@ -15,7 +15,7 @@ export const siteConfig = {
   navAfter: "月見小笺",
 
   // 2. 头像设置 (支持网络链接，或将图片放入 public 文件夹后使用 "/me.jpg")
-  avatarUrl: "https://cdn.jsdelivr.net/gh/reayc1769-hub/my-blog-images@main/Screenshot_20260808_181906.jpg",
+  avatarUrl: "https://cdn.jsdelivr.net/gh/reayc1769-hub/my-blog-images@main/Screenshot_20261225_094911.jpg",
 
   // 3. 网站背景设置 (二选一)
   // 如果想用纯图片背景，请在下面 bgImage 写路径，并将 useGradient 设为 false
@@ -70,6 +70,6 @@ export const siteConfig = {
     maxOutputTokens: 150,
     temperature: 0.85,
   },
-  friendLinkApplyFormat: "名称：Tsukimi的笺文\n简介：今天我也要学习吗\n链接：https://www.xinghuisama.top\n头像：https://bu.dusays.com/2026/03/24/69c1e38ac1846.jpg",
+  friendLinkApplyFormat: "名称：Tsukimi的笺文\n简介：今天我也要学习吗\n链接：https://tsukimi-y7qm.onrender.com\n头像：https://cdn.jsdelivr.net/gh/reayc1769-hub/my-blog-images@main/Screenshot_20261225_094911.jpg",
   enableLevelSystem: true,
 };
